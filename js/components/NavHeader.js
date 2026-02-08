@@ -1,4 +1,4 @@
-class NavHeader extends HTMLElement {
+export class NavHeader extends HTMLElement {
   constructor() {
     super();
     this.attachShadow({ mode: 'open' });

@@ -1,4 +1,4 @@
-class ProjectsSection extends HTMLElement {
+export class ProjectsSection extends HTMLElement {
   constructor() {
     super();
     this.attachShadow({ mode: 'open' });
@@ -65,15 +65,6 @@ class ProjectsSection extends HTMLElement {
 
       <section id="projects">
         <div class="container">
-            <span class="big-number">01</span>
-            <div class="section-header reveal">
-                <span style="color:var(--accent); font-family:var(--font-code);">// SELECTED WORKS</span>
-                <h2>Proyectos <span class="gradient-text">Destacados</span></h2>
-            </div>
-
-          <div class="subtitle">// Selected Works</div>
-          <h2 class="title">Proyectos Destacados</h2>
-          
           <ul id="filter">
             <li><button data-filter="all" class="active">All</button></li>
             <li><button data-filter="layout">Layout</button></li>

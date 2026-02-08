@@ -1,4 +1,4 @@
-class ProjectCard extends HTMLElement {
+export class ProjectCard extends HTMLElement {
   constructor() {
     super();
     this.attachShadow({ mode: 'open' });
