@@ -1,0 +1,38 @@
+:root {
+    --bg-deep: #050505;
+    --bg-surface: #0f0f11;
+    --primary: #8b5cf6;     /* Violeta eléctrico */
+    --secondary: #06b6d4;   /* Cyan ciberpunk */
+    --accent: #f43f5e;      /* Rosa neón */
+    --figma: #F24E1E;       /* Figma Brand */
+    --storybook: #FF4785;   /* Storybook Brand */
+    --text-main: #ffffff;
+    --text-dim: #9ca3af;
+    --font-display: 'Outfit', sans-serif;
+    --font-code: 'JetBrains Mono', monospace;
+    --ease-elastic: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+body {
+    background-color: var(--bg-deep);
+    color: var(--text-main);
+    font-family: var(--font-display);
+    margin: 0;
+    overflow-x: hidden;
+    cursor: none; /* Ocultamos cursor nativo para usar el custom */
+}
+
+.gradient-text {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+/* Scrollbar personalizada */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--bg-deep); }
+::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--primary); }
+
+:not(:defined) { opacity: 0; }
